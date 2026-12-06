@@ -12,14 +12,6 @@
 
 <br/>
 
-## À propos
-
-Je suis **MB212ZZ**, passionné par l'informatique, le développement et les nouvelles technologies.
-
-Je développe principalement des logiciels et des projets personnels, tout en découvrant de nouveaux outils et langages.
-
-<br/>
-
 ## Projet phare
 
 <div align="center">
@@ -84,14 +76,6 @@ Spow a été développé pour simplifier les tâches répétitives et proposer u
 
 </div>
 
-<br/>
-
-## Me retrouver
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-MB212ZZ-010617?style=for-the-badge&logo=github)](https://github.com/MB212ZZ)
-[![Spow](https://img.shields.io/badge/Projet-Spow-2169DC?style=for-the-badge&logo=github)](https://github.com/MB212ZZ/Spow)
 
 <br/>
 
