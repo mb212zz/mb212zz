@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010617,50:10254A,100:2169DC&height=230&section=header&text=MB212ZZ&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=Développement%20et%20projets%20personnels&descSize=22&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=438BFF&center=true&vCenter=true&width=640&lines=Développement+de+logiciels;Création+de+projets+personnels;Créateur+de+Spow" />
-
 ![Visites](https://komarev.com/ghpvc/?username=MB212ZZ&label=Visites&color=2169DC&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/MB212ZZ?label=Followers&style=for-the-badge&logo=github&color=010617)
 ![Projet](https://img.shields.io/badge/Projet%20phare-Spow-2169DC?style=for-the-badge)
